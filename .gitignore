@@ -1,0 +1,23 @@
+# Build results
+/bin/
+/build/
+*.o
+*.d
+
+# Local server state
+/data/
+*.rdb
+*.my_rdb
+*.my_rdb.lock
+
+# Local guides, backups and editor files
+/output/
+*.pdf
+*.zip
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*

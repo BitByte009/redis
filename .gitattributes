@@ -1,0 +1,7 @@
+# Keep Linux build and test files usable from Windows checkouts under WSL.
+* text=auto
+Makefile text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
